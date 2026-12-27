@@ -1,0 +1,13 @@
+# Copyright (C) 2020-2026 Dave Mollen
+# From dm-Repeat, https://github.com/davemollen/dm-Repeat
+# Modified in 2026 for the LoopPad, Copyright (C) 2026 Robert Amstadt
+# SPDX-License-Identifier: GPL-3.0-only
+
+@prefix lv2:  <http://lv2plug.in/ns/lv2core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<http://looperlative.com/plugins/stereo_repeat>
+    a lv2:Plugin ;
+    lv2:binary <libstereo_repeat.so> ;
+    rdfs:seeAlso <stereo_repeat.ttl> .
+<http://looperlative.com/plugins/stereo_repeat> rdfs:seeAlso <modgui.ttl> .

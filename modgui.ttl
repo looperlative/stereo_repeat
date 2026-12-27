@@ -1,0 +1,44 @@
+# Copyright (C) 2020-2026 Dave Mollen
+# From dm-Repeat, https://github.com/davemollen/dm-Repeat
+# Modified in 2026 for the LoopPad, Copyright (C) 2026 Robert Amstadt
+# SPDX-License-Identifier: GPL-3.0-only
+
+@prefix modgui: <http://moddevices.com/ns/modgui#> .
+@prefix lv2:    <http://lv2plug.in/ns/lv2core#> .
+
+<http://looperlative.com/plugins/stereo_repeat>
+    modgui:gui [
+        modgui:resourcesDirectory <modgui> ;
+        modgui:iconTemplate <modgui/icon-stereo-repeat.html> ;
+        modgui:stylesheet <modgui/stylesheet-stereo-repeat.css> ;
+        modgui:screenshot <modgui/screenshot-stereo-repeat.png> ;
+        modgui:thumbnail <modgui/thumbnail-stereo-repeat.png> ;
+        modgui:javascript <modgui/javascript.js> ;
+        modgui:brand "Looperlative" ;
+        modgui:label "Stereo Repeat" ;
+        modgui:model "boxy" ;
+        modgui:panel "5-knobs" ;
+        modgui:color "cyan" ;
+        modgui:knob "black" ;
+        modgui:port [
+            lv2:index 0 ;
+            lv2:symbol "freq" ;
+            lv2:name "Freq" ;
+        ] , [
+            lv2:index 1 ;
+            lv2:symbol "repeats" ;
+            lv2:name "Repeats" ;
+        ] , [
+            lv2:index 2 ;
+            lv2:symbol "feedback" ;
+            lv2:name "Feedback" ;
+        ] , [
+            lv2:index 3 ;
+            lv2:symbol "skew" ;
+            lv2:name "Skew" ;
+        ] , [
+            lv2:index 4 ;
+            lv2:symbol "limiter" ;
+            lv2:name "Limiter" ;
+        ] ;
+    ] .
