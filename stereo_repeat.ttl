@@ -24,7 +24,7 @@
 	lv2:optionalFeature lv2:hardRTCapable ;
 	mod:brand "Looperlative" ;
 	mod:label "Stereo Repeat" ;
-	lv2:minorVersion 0 ;
+	lv2:minorVersion 2 ;
 	lv2:microVersion 0 ;
 	rdfs:comment """
 A multi-tap delay effect. Go from super tight repeats to crescendo's to bouncing ball like sounds.
