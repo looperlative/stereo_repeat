@@ -25,9 +25,9 @@
 	mod:brand "Looperlative" ;
 	mod:label "Stereo Repeat" ;
 	lv2:minorVersion 2 ;
-	lv2:microVersion 0 ;
+	lv2:microVersion 2 ;
 	rdfs:comment """
-A multi-tap delay effect. Go from super tight repeats to crescendo's to bouncing ball like sounds.
+A multi-tap delay effect. Go from super tight repeats to crescendos to bouncing-ball-like sounds.
 A stereo version of Dave Mollen's dm-Repeat: left and right are delayed separately with the same settings, and the limiter turns both down together so the stereo image stays put. Repeats that would land more than about 10 seconds after the note are left out.
 """ ;
 	lv2:port [
@@ -35,6 +35,7 @@ A stereo version of Dave Mollen's dm-Repeat: left and right are delayed separate
 		lv2:index 0 ;
 		lv2:symbol "freq" ;
 		lv2:name "Freq" ;
+		rdfs:comment "How many repeats per second. Higher is closer together." ;
 		lv2:portProperty pprops:logarithmic , mod:tempoRelatedDynamicScalePoints ;
 		lv2:default 4.0 ;
 		lv2:minimum 0.1 ;
@@ -45,6 +46,7 @@ A stereo version of Dave Mollen's dm-Repeat: left and right are delayed separate
 		lv2:index 1 ;
 		lv2:symbol "repeats" ;
 		lv2:name "Repeats" ;
+		rdfs:comment "How many times you hear the note, counting the note itself: 4 is the note and three repeats." ;
 		lv2:portProperty lv2:integer ;
 		lv2:default 4.0 ;
 		lv2:minimum 1.0 ;
@@ -54,6 +56,7 @@ A stereo version of Dave Mollen's dm-Repeat: left and right are delayed separate
 		lv2:index 2 ;
 		lv2:symbol "feedback" ;
 		lv2:name "Feedback" ;
+		rdfs:comment "How the level changes from one repeat to the next. At 100% all are equally loud. Below that they fade out, above it they build up. Negative values reverse the order." ;
 		lv2:default 100.0 ;
 		lv2:minimum -125.0 ;
 		lv2:maximum 125.0 ;
@@ -63,6 +66,7 @@ A stereo version of Dave Mollen's dm-Repeat: left and right are delayed separate
 		lv2:index 3 ;
 		lv2:symbol "skew" ;
 		lv2:name "Skew" ;
+		rdfs:comment "Changes the spacing as the repeats go on. Negative makes them speed up, like a bouncing ball. Positive makes them slow down." ;
 		lv2:default 0.0 ;
 		lv2:minimum -100.0 ;
 		lv2:maximum 100.0 ;
@@ -72,6 +76,7 @@ A stereo version of Dave Mollen's dm-Repeat: left and right are delayed separate
 		lv2:index 4 ;
 		lv2:symbol "limiter" ;
 		lv2:name "Limiter" ;
+		rdfs:comment "Holds back the peaks when many repeats add up. Turning it on adds 2 ms of latency." ;
 		lv2:portProperty lv2:integer, lv2:toggled;
 		lv2:default 0 ;
 		lv2:minimum 0 ;
