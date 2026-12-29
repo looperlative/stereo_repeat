@@ -61,7 +61,7 @@ make images     # regenerate the modgui screenshot and thumbnail
 
 After deploying, restart mod-host before mod-ui, or reboot.
 
-The Rust toolchain is borrowed from `~/Sources/LoopPad_Jack2/plugins/build/rust`
+The Rust toolchain is borrowed from `~/Sources/LoopPad_Unified/plugins/build/rust`
 (set `LOOPPAD_ROOT` if the tree is elsewhere). `make test` skips two upstream
 tests that also fail on unmodified dm-Repeat.
 
